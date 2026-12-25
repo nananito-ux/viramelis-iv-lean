@@ -1,5 +1,9 @@
 # VIRAMELIS IV — The Manipulation Paradox
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-25-000039.svg)](https://data.palomar-registry.org/entries/PALOMAR-2026-12-25-000039-v1.json)
+
+**Palomar registration:** [PALOMAR-2026-12-25-000039 v1 (official registry data)](https://data.palomar-registry.org/entries/PALOMAR-2026-12-25-000039-v1.json), registered 25 December 2026 on the exact source commit [`cc531edb2bf0ae1857a8e4f88e0302ebb2970f83`](https://github.com/nananito-ux/viramelis-iv-lean/tree/cc531edb2bf0ae1857a8e4f88e0302ebb2970f83). All 37 principal declarations passed mechanical verification; the automated editorial review found no blocking problem. The eleven supporting statements remain in the source and are not separate registered claims.
+
 Viktor Diakin, *The Manipulation Paradox: Evolutionary Origins, Escalation and Collapse of Autonomous Cognition*, [Hexagon 2612.00588v2](https://hexagonmath.org/2612.00588v2) (manuscript version 4.0, 12 December 2026).
 
 This is a substantive Lean formalization of the mathematical models in Sections 2–9 of the paper. It develops decision models, replicator dynamics and Filippov sliding, optimal adaptive parity queries, finite strategic games, measure identification, and optional verification under randomized fees. It is not a test of the proposed social or historical explanation: no new human-participant data were collected, the proposed experiment is not reported as completed, and neither empirical validity nor scientific novelty follows from the kernel checks.
